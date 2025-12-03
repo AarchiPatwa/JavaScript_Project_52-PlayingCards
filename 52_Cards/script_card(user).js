@@ -1,7 +1,7 @@
  function displayCard() {
     // Get the input element where the user types the card value
     const valueInput = document.getElementById("cardValue");
-    // Get the selected suit (♠//2660->alt+x, ♥//2665->alt+x, ♦//2666->alt+x, ♣//2663->alt+x) from the dropdown
+    //  Get the selected suit (♠//2660->alt+x, ♥//2665->alt+x, ♦//2666->alt+x, ♣//2663->alt+x) from the dropdown
     const suit = document.getElementById("cardSuit").value;
     // Get and format the entered card value (uppercase and trimmed)
     const value = valueInput.value.toUpperCase().trim();
